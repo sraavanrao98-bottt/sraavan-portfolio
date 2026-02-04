@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sraavan Rao | Customer Service & Call Center Professional</title>
+
+  <style>
+    :root {
+      --bg-main: #f5f7fa;
+      --bg-container: #ffffff;
+      --text-main: #222;
+      --text-muted: #555;
+      --border-light: #e0e0e0;
+      --accent: #0077ff;
+      --accent-soft: #e6f0ff;
+      --card-bg: #f7f9fc;
+    }
+
+    body.dark {
+      --bg-main: #0f172a;
+      --bg-container: #111827;
+      --text-main: #e5e7eb;
+      --text-muted: #9ca3af;
+      --border-light: #1f2937;
+      --accent: #60a5fa;
+      --accent-soft: #1e3a8a;
+      --card-bg: #1f2937;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, var(--bg-main), var(--accent-soft));
+      color: var(--text-main);
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      transition: background 0.4s ease, color 0.4s ease;
+    }
+
+    .container {
+      background: var(--bg-container);
+      border-radius: 14px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+      padding: 40px 30px;
+      position: relative;
+      transition: background 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 5px;
+      letter-spacing: 0.5px;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: var(--text-muted);
+    }
+
+    .contact {
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .dark-toggle {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-light);
+      border-radius: 30px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      color: var(--text-main);
+    }
+
+    .dark-toggle:hover {
+      background: var(--accent-soft);
+    }
+
+    .download-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0, 119, 255, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 119, 255, 0.35);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 30px;
+      margin-top: 20px;
+    }
+
+    .tab-button {
+      flex: 1;
+      padding: 12px 0;
+      border: none;
+      border-radius: 8px;
+      background: var(--card-bg);
+      color: var(--text-main);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border: 1px solid var(--border-light);
+    }
+
+    .tab-button:hover {
+      background: var(--accent-soft);
+    }
+
+    .tab-button.active {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 10px rgba(0, 119, 255, 0.25);
+      border-color: transparent;
+    }
+
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h2 {
+      font-size: 21px;
+      border-bottom: 2px solid var(--border-light);
+      padding-bottom: 6px;
+      margin-top: 35px;
+      margin-bottom: 15px;
+      color: var(--text-main);
+    }
+
+    p {
+      font-size: 14px;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    li {
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+
+    .job-title {
+      font-weight: 700;
+      margin-top: 20px;
+      color: var(--text-main);
+    }
+
+    .job-date {
+      font-style: italic;
+      font-size: 13px;
+      margin-bottom: 6px;
+      color: var(--text-muted);
+    }
+
+    .contact-section {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 30px 22px;
+      margin-top: 60px;
+      text-align: center;
+      border: 1px solid var(--border-light);
+    }
+
+    .contact-section h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .contact-section p {
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: var(--text-muted);
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .contact-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    .email-btn {
+      background: var(--accent);
+    }
+
+    .whatsapp-btn {
+      background: #25d366;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: #ffffff;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+      text-decoration: none;
+      z-index: 1000;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .floating-whatsapp:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .animate {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+
+    .animate.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container animate">
+
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+    <h1>SRAAVAN RAO</h1>
+    <div class="subtitle">Customer Service & Call Center Executive</div>
+
+    <div class="contact">
+      Sungai Petani, Kedah, Malaysia<br />
+      Phone: 017-567 5298 | Email: sraavanrao98@gmail.com<br />
+      Portfolio:
+      <a href="https://sraavanrao98-bottt.github.io/sraavan-portfolio/" target="_blank">
+        sraavanrao98-bottt.github.io/sraavan-portfolio
+      </a>
+      <br />
+      <a href="Resume.pdf" class="download-btn" download>Download Resume (PDF)</a>
+    </div>
+
+    <div class="tabs animate">
+      <button class="tab-button active" onclick="openTab(event, 'resume')">Resume</button>
+      <button class="tab-button" onclick="openTab(event, 'coverletter')">Cover Letter</button>
+    </div>
+
+    <div id="resume" class="tab-content active animate">
+
+      <h2>Professional Summary</h2>
+      <p>
+        Customer-focused professional with proven experience in customer service, telemarketing support,
+        and retail sales environments. Skilled in handling inbound and outbound customer interactions,
+        building rapport, identifying customer needs, and converting inquiries into successful sales outcomes.
+        Strong communicator with the ability to manage objections, resolve issues efficiently, and maintain
+        high levels of customer satisfaction while meeting performance targets.
+      </p>
+
+      <h2>Core Skills</h2>
+      <ul>
+        <li>Customer Service & Support</li>
+        <li>Inbound & Outbound Call Handling</li>
+        <li>Telemarketing & Lead Conversion</li>
+        <li>Customer Retention & Relationship Management</li>
+        <li>Sales Pitching & Objection Handling</li>
+        <li>CRM & Customer Data Management</li>
+        <li>Complaint Resolution</li>
+        <li>Target & KPI Achievement</li>
+      </ul>
+
+      <h2>Work Experience</h2>
+
+      <div class="job-title">Customer Service & Sales Executive – Maxis Broadband Sdn Bhd</div>
+      <div class="job-date">June 2023 – August 2025</div>
+      <p>
+        Delivered high-quality customer service through daily customer interactions, supporting both sales
+        and after-sales processes. Handled customer inquiries, explained broadband services, and managed
+        follow-ups while maintaining professionalism and empathy.
+      </p>
+      <p>
+        Actively engaged in telemarketing-style outreach and lead generation by identifying potential customers,
+        presenting tailored broadband solutions, and converting prospects into active subscribers. Managed
+        objections and service-related issues efficiently while maintaining accurate customer records and
+        achieving sales and retention targets.
+      </p>
+
+      <div class="job-title">Customer Support / Quality Control Assistant – Ever Bright Sdn Bhd</div>
+      <div class="job-date">June 2019 – April 2023</div>
+      <p>
+        Supported customer-related quality assurance processes by ensuring products met required standards
+        prior to delivery. Coordinated between warehouse operations and customer requirements to minimize
+        complaints and returns while maintaining accurate documentation.
+      </p>
+
+      <div class="job-title">Production Operator – Thong Guan Sdn Bhd</div>
+      <div class="job-date">October 2017 – April 2019</div>
+      <p>
+        Operated and monitored production machinery while ensuring product quality and compliance with
+        safety standards. Developed strong discipline, teamwork, and accountability in a fast-paced environment.
+      </p>
+
+      <h2>Education & Certifications</h2>
+
+      <p><strong>Diploma in Retail Management – Alison Academy</strong> (Completed 2024)</p>
+      <p>
+        Completed a comprehensive Diploma in Retail Management with strong emphasis on customer service
+        excellence, sales communication, consumer behavior, and relationship management.
+      </p>
+
+      <p><strong>Google Analytics for Power Users – Google Academy</strong> (2022)</p>
+      <p>
+        Developed analytical skills to understand customer behavior, performance metrics, and data-driven
+        decision-making to support customer engagement and sales strategies.
+      </p>
+
+    </div>
+
+    <div id="coverletter" class="tab-content animate">
+
+      <h2>Cover Letter</h2>
+      <p><strong>Customer Service / Call Center Executive</strong></p>
+
+      <p>Dear Hiring Manager,</p>
+
+      <p>
+        I am writing to express my interest in the Customer Service / Call Center Executive position. With
+        hands-on experience in customer engagement, sales support, and telemarketing-oriented environments,
+        I am confident in my ability to contribute positively to your customer experience and performance targets.
+      </p>
+
+      <p>
+        In my most recent role with Maxis Broadband Sdn Bhd, I worked closely with customers on a daily basis,
+        handling inquiries, explaining services, managing follow-ups, and converting prospects into active
+        customers. I developed strong communication and listening skills, allowing me to understand customer
+        needs quickly while maintaining professionalism and empathy.
+      </p>
+
+      <p>
+        I have experience managing objections, resolving customer concerns, and maintaining accurate customer
+        records. My background in quality control and operations has strengthened my attention to detail and
+        ability to remain calm in fast-paced, high-volume environments.
+      </p>
+
+      <p>
+        I am motivated, reliable, and eager to grow within a customer-focused organization. I would welcome
+        the opportunity to discuss how I can contribute to your call center operations.
+      </p>
+
+      <p>Yours sincerely,<br /><strong>Sraavan Rao</strong></p>
+
+    </div>
+
+    <div class="contact-section animate">
+      <h3>Contact Me</h3>
+      <p>
+        Interested in hiring me or have any questions? Feel free to reach out — I’m happy to connect!
+      </p>
+
+      <div class="contact-buttons">
+        <a href="mailto:sraavanrao98@gmail.com" class="contact-btn email-btn">
+          Email Me
+        </a>
+        <a href="https://wa.me/60175675298" target="_blank" class="contact-btn whatsapp-btn">
+          WhatsApp Me
+        </a>
+      </div>
+    </div>
+
+    <footer class="animate">
+      © 2026 Sraavan Rao | Customer Service & Call Center Portfolio
+    </footer>
+
+  </div>
+
+  <a href="https://wa.me/60175675298" target="_blank" class="floating-whatsapp" title="Chat on WhatsApp">
+    💬
+  </a>
+
+  <script>
+    function openTab(evt, tabName) {
+      const tabContents = document.querySelectorAll(".tab-content");
+      const tabButtons = document.querySelectorAll(".tab-button");
+
+      tabContents.forEach(tab => tab.classList.remove("active"));
+      tabButtons.forEach(btn => btn.classList.remove("active"));
+
+      document.getElementById(tabName).classList.add("active");
+      evt.currentTarget.classList.add("active");
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark");
+    }
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    });
+
+    document.querySelectorAll(".animate").forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
